@@ -1,0 +1,7 @@
+{
+  "name": "CoreU Innovation Systems",
+  "description": "CoreU corporate platform voor baanbrekende innovatie en technologische oplossingen in Smart Cities, Maritiem, Luchtvaart en Fabrieksautomatisering.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
